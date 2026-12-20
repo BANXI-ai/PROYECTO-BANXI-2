@@ -1,4 +1,1 @@
-streamlit
-anthropic
-pandas
-openpyxl
+
